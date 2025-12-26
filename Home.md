@@ -27,7 +27,7 @@ Here are steps and references used to attempt an estimate of tree heights and de
   - LAS Tools
   - MapFlow (AI)
   - Open LiDAR Toolbox
-  - Orfeo Toolkit
+  - Orfeo Toolbox Provider
   - Point sampling tool
   - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
   - Tree Density Calculator
