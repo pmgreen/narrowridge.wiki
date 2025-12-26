@@ -30,11 +30,11 @@ Here are steps and references used to attempt an estimate of tree heights and de
   - Orfeo Toolbox Provider
   - Point sampling tool
   - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
-  - Tree Density Calculator
+  - Tree Density Calculator (busted; see Pain Points)
   - TreeEyes (AI)
 
 ## Pain points
 (possibly relevant to Ubuntu folks)
-- on Ubuntu, it seemed necessary to install SAGA from source. Thanks to Paul J. Shapley for creating [a helpful guide](https://www.paulshapley.com/2025/08/how-to-compile-saga-gis-from-source-on.html)
+- on Ubuntu, it seemed necessary to install SAGA from source. Thanks to Paul J. Shapley for creating [a helpful guide].(https://www.paulshapley.com/2025/08/how-to-compile-saga-gis-from-source-on.html)
 - flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it does not work well with SAGA on the host system
 - The QGIS Tree Density Calculator plugin is busted (as of late 2025)
