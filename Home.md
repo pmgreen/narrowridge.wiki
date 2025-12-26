@@ -14,6 +14,8 @@ Here are steps and references used to attempt an estimate of tree heights and de
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
 - [ ] remove areas of forest loss from the canopy height models and repeat the last two steps above
+- [ ] refine parcels
+- [ ] test AI tools (TreeEyes, MapFlow)
 
 ## References
 - QGIS and LiDAR ([northrivergeographic.com](https://www.northrivergeographic.com/?s=lidar)): Randal Hale is an outspoken champion for open source GIS, a Tennessean, and a nice guy
