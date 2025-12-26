@@ -1,1 +1,37 @@
-Welcome to the narrowridge wiki!
+# Estimating tree height and density
+Here are steps and references used to attempt an estimate of tree heights and density within parcels held by the Narrow Ridge Center.
+
+**Note** (because technical context matters): this work has been done using QGIS 3.44 (ubuntugis unstable) on Ubuntu 24.04 LTS. Some QGIS builds (like 3.40 LTS) can't handle LiDAR (las or laz) because they lack PDAL support. Either Flatpak QGIS or QGIS from ubuntugis unstable PPA (and probably older versions of QGIS as well) were the ways forward for working with LiDAR in late 2025. 
+
+## Steps
+- [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
+- [x] get DSM and DTM from LiDAR data
+- [x] DSM - DTM = CHM
+- [ ] use CHM to estimate individual tree heights and volume
+- [ ] produce a meaningful report (e.g. histogram, statistics)
+
+### Enhancements
+- [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
+  - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
+- [ ] remove areas of forest loss from the canopy height models and repeat the last two steps above
+
+## References
+- QGIS and LiDAR [northrivergeographic.com](https://www.northrivergeographic.com/?s=lidar): Randal Hale is an outspoken champion for open source GIS, a Tennessean, and a nice guy
+- Tree Height from LiDAR with QGIS [YouTube](https://www.youtube.com/watch?v=yJpm6sBq8Sk): helpful and concise video from Geospatial School on how to derive digital terrain model (DTM) and digital surface model (DSM) to then generate a canopy height model (CHM)
+- Individual Tree Detection [awf-wiki](https://wiki.awf.forst.uni-goettingen.de/wiki/index.php/Individual_Tree_Detection_(ITC)): from 2018 and contains errors but lays out a framework
+- How to measure canopy height and volume using QGIS [YouTube](https://www.youtube.com/watch?v=b4uKe0faI94): a very thorough approach applies to drone imagery
+- QGIS Plugins installed (in alphabetical order)
+  - CHM from LiDAR
+  - LAS Tools
+  - MapFlow (AI)
+  - Open LiDAR Toolbox
+  - Orfeo Toolkit
+  - Point sampling tool
+  - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
+  - TreeEyes (AI)
+
+## Pain points
+(possibly relevant for Ubuntu folks)
+- flatpak QGIS has PDAL (LiDAR) support but because it is sand boxed, it does not work well with SAGA (which is powerful software for this type of analysis)
+- on Ubuntu, it seems to be recommended to install SAGA from source. Thanks to Paul J. Shapley for creating [a helpful guide](https://www.paulshapley.com/2025/08/how-to-compile-saga-gis-from-source-on.html). 
+- The QGIS Tree Density Calculator plugin is busted (as of late 2025)
