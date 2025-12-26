@@ -7,7 +7,8 @@ Here are steps and references used to attempt an estimate of tree heights and de
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
 - [x] get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
 - [x] DSM - DTM = canopy height model (CHM)
-- [ ] use CHM to estimate individual tree heights and volume
+- [ ] use CHM to estimate individual tree heights
+- [ ] use CHM to estimate tree volume
 - [ ] produce a meaningful report (e.g. histogram, statistics)
 
 ### Enhancements
