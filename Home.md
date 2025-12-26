@@ -25,6 +25,7 @@ Here are steps and references used to attempt an estimate of tree heights and de
 - Tree Height from LiDAR with QGIS ([YouTube](https://www.youtube.com/watch?v=yJpm6sBq8Sk)): helpful and concise video from Geospatial School on how to derive digital terrain model (DTM) and digital surface model (DSM) to then generate a canopy height model (CHM)
 - Individual Tree Detection ([awf-wiki](https://wiki.awf.forst.uni-goettingen.de/wiki/index.php/Individual_Tree_Detection_(ITC))): from 2018, and contains errors, but lays out an interesting framework
 - How to measure canopy height and volume using QGIS ([YouTube](https://www.youtube.com/watch?v=b4uKe0faI94)): a thorough approach applied to drone imagery
+- How to compile SAGA GIS from source on Ubuntu 24.04.3 LTS ([paulshapley.com](https://www.paulshapley.com/2025/08/how-to-compile-saga-gis-from-source-on.html)): it seemed necessary to install SAGA from source on Ubuntu. Thanks to Paul J. Shapley for creating a helpful guide.
 - QGIS Plugins installed for this (in alphabetical order)
   - CHM from LiDAR
   - LAS Tools
@@ -38,6 +39,5 @@ Here are steps and references used to attempt an estimate of tree heights and de
 
 ## Pain points
 (possibly relevant to Ubuntu folks)
-- on Ubuntu, it seemed necessary to install SAGA from source. Thanks to Paul J. Shapley for creating [a helpful guide](https://www.paulshapley.com/2025/08/how-to-compile-saga-gis-from-source-on.html).
 - flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it does not work well with SAGA on the host system
 - The QGIS Tree Density Calculator plugin is busted (as of late 2025)
