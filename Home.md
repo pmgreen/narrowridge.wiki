@@ -18,8 +18,8 @@ Here are steps and references used to attempt an estimate of tree heights and de
 ## References
 - QGIS and LiDAR [northrivergeographic.com](https://www.northrivergeographic.com/?s=lidar): Randal Hale is an outspoken champion for open source GIS, a Tennessean, and a nice guy
 - Tree Height from LiDAR with QGIS [YouTube](https://www.youtube.com/watch?v=yJpm6sBq8Sk): helpful and concise video from Geospatial School on how to derive digital terrain model (DTM) and digital surface model (DSM) to then generate a canopy height model (CHM)
-- Individual Tree Detection [awf-wiki](https://wiki.awf.forst.uni-goettingen.de/wiki/index.php/Individual_Tree_Detection_(ITC)): from 2018 and contains errors but lays out a framework
-- How to measure canopy height and volume using QGIS [YouTube](https://www.youtube.com/watch?v=b4uKe0faI94): a very thorough approach applies to drone imagery
+- Individual Tree Detection [awf-wiki](https://wiki.awf.forst.uni-goettingen.de/wiki/index.php/Individual_Tree_Detection_(ITC)): from 2018 and contains errors but lays out an interesting framework
+- How to measure canopy height and volume using QGIS [YouTube](https://www.youtube.com/watch?v=b4uKe0faI94): a very thorough approach, applies to drone imagery
 - QGIS Plugins installed (in alphabetical order)
   - CHM from LiDAR
   - LAS Tools
