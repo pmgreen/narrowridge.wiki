@@ -1,7 +1,7 @@
 # Estimating tree height and density
 Here are steps and references used to attempt an estimate of tree heights and density within parcels held by the Narrow Ridge Center.
 
-**Technical note** (because context matters): this work has been done using QGIS 3.44 (from ubuntugis unstable) on Ubuntu 24.04 LTS. Some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) are the ways forward for working with LiDAR as of late 2025. 
+**Technical note** (because context matters): this work has been done using QGIS 3.44 (from ubuntugis unstable) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) are the ways forward for working with LiDAR data as of late 2025. 
 
 ## Steps
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
