@@ -9,7 +9,7 @@ Here are steps and references used to attempt an estimate of tree heights and de
 - [x] DSM - DTM = canopy height model (CHM)
 - [ ] use CHM to estimate individual tree heights
 - [ ] use CHM to estimate tree volume
-- [ ] produce a meaningful report (e.g. histogram, statistics)
+- [ ] produce meaningful reports (e.g. histograms, stats)
 
 ### Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
