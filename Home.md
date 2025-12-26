@@ -32,6 +32,6 @@ Here are steps and references used to attempt an estimate of tree heights and de
 
 ## Pain points
 (possibly relevant to Ubuntu folks)
-- flatpak QGIS has PDAL (LiDAR) support but because it is sand boxed, it does not work well with SAGA (which is powerful software for this type of analysis)
+- flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it does not work well with SAGA on the host system
 - on Ubuntu, it seems to be recommended to install SAGA from source. Thanks to Paul J. Shapley for creating [a helpful guide](https://www.paulshapley.com/2025/08/how-to-compile-saga-gis-from-source-on.html). 
 - The QGIS Tree Density Calculator plugin is busted (as of late 2025)
