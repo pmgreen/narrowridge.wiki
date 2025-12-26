@@ -30,6 +30,7 @@ Here are steps and references used to attempt an estimate of tree heights and de
   - Orfeo Toolkit
   - Point sampling tool
   - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
+  - Tree Density Calculator
   - TreeEyes (AI)
 
 ## Pain points
