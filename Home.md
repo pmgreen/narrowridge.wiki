@@ -17,7 +17,7 @@ Here are steps and references used to attempt an estimate of tree heights and de
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
 - [ ] remove areas of forest loss from the canopy height models and repeat the last two steps above
 - [ ] refine parcels
-- [ ] test AI tools (TreeEyes, MapFlow)
+- [ ] test AI tools (Tree Eyed, MapFlow)
 - [ ] document steps taken here, to save others from unnecessary suffering
 
 ## References & Notes
@@ -35,7 +35,7 @@ Here are steps and references used to attempt an estimate of tree heights and de
   - Point sampling tool
   - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
   - Tree Density Calculator (busted; see Pain Points)
-  - TreeEyes (AI)
+  - Tree Eyed (AI)
 
 ## Pain Points
 - for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it does not work well with SAGA on the host system
