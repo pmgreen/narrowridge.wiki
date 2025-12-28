@@ -3,6 +3,11 @@ Here are steps and references used to attempt an estimate of tree heights and de
 
 **Technical note** (because the details matter): this work has been done using QGIS 3.44 (from ubuntugis unstable) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
 
+## Preliminary results
+### NRC managed parcels
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/36153f56-c68c-4679-82f8-54200d4562bb" />
+
+
 ## Basic Steps
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
 - [x] get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
