@@ -7,6 +7,29 @@ Here are steps and references used to attempt an estimate of tree heights and de
 ### NRC managed parcels
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/36153f56-c68c-4679-82f8-54200d4562bb" />
 
+#### from QGIS statistical summary
+<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+Statistic | Value
+-- | --
+Count | 13098
+Sum | 584558
+Mean | 44.6296
+Median | 46
+St dev (pop) | 18.201
+St dev (sample) | 18.2017
+Minimum | 3
+Maximum | 115
+Range | 112
+Minority | 97
+Majority | 52
+Variety | 102
+Q1 | 31
+Q3 | 57
+IQR | 26
+Missing (null) values | 0
+
+### Leaseholder managed parcels
+... in process ...
 
 ## Basic Steps
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
