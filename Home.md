@@ -6,7 +6,7 @@ Steps and references used to attempt an estimate of tree heights and density wit
 ## Preliminary results
 ### NRC managed parcels
 
-_"Seeds" estimating tree crowns (generated through a multi-stepped process)_
+_'Seed points' estimating tree crowns (generated through a multi-stepped process)_
 
 <img width="20%" alt="image" src="https://github.com/user-attachments/assets/0d72abbd-6c9b-483b-990a-533d153ff807" />
 <br />
