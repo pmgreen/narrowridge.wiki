@@ -1,5 +1,5 @@
 # Estimating tree height and density
-Summary results, steps, and references from an attempt to use USGS LiDAR data (from 2016-2017) to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.  
+Summary results, steps, and references from an attempt to use USGS LiDAR data (latest is from 2016-2017) to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.  
 
 ## Summary results
 <img width="45%" alt="nrc managed barchart" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
@@ -7,6 +7,13 @@ Summary results, steps, and references from an attempt to use USGS LiDAR data (f
 
 _Bar charts of 'seed points' (estimated tree locations and heights)_
 
+***
+<img width="43%" alt="image" src="https://github.com/user-attachments/assets/312b3b9b-492c-439a-8e6c-ce3037f15c44" />
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/d80f3239-fb65-47dc-acee-84591184c137" />
+
+
+
+_Pie charts showing forested vs. non-forested areas (where 'forested' means vegetation over 10 ft. tall)_
 ***
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
@@ -30,7 +37,7 @@ IQR | 26 | 26
 Missing (null) values | 0 | 0 
 
 _Statistics on the same seed point data from the QGIS statistical summary tool<br />
-\* 3' minimum is arbitrary_
+\* 3' minimum is arbitrary_ [**TODO**: make this 10']
 
 ***
 
@@ -49,6 +56,7 @@ _Statistics on the same seed point data from the QGIS statistical summary tool<b
 ## Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
+- [ ] for statistics and charts set forest threshold to 10'
 - [ ] remove areas of recent forest loss from the canopy height models
 - [ ] refine parcels
 - [ ] test AI plugins for tree detection
