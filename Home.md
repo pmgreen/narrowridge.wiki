@@ -5,10 +5,10 @@ Steps and references used to attempt an estimate of tree heights and density wit
 
 ## Preliminary results
 ### NRC managed parcels
-
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/36153f56-c68c-4679-82f8-54200d4562bb" />
 
-From the QGIS statistical summary
+_Bar chart of seed points (estimates of tree locations and heights)_
+
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 Statistic | Value
 -- | --
@@ -29,6 +29,8 @@ Q3 | 57
 IQR | 26
 Missing (null) values | 0
 
+_Statistics from the same seed point data (from the QGIS statistical summary tool)_
+
 ### Leaseholder managed parcels
 ... in process ...
 
@@ -44,10 +46,12 @@ Missing (null) values | 0
 ### Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
-- [ ] remove areas of forest loss from the canopy height models and repeat the last two steps above
+- [ ] remove areas of recent forest loss from the canopy height models
 - [ ] refine parcels
-- [ ] test AI tools (Tree Eyed, MapFlow)
-- [ ] document steps taken here, to save others from unnecessary suffering
+- [ ] test AI plugins for tree detection
+ - [x] Tree Eyed
+ - [ ] MapFlow
+- [ ] document steps taken here in more detail, to save others from unnecessary suffering
 
 ## References & Notes
 - QGIS and LiDAR ([northrivergeographic.com](https://www.northrivergeographic.com/?s=lidar)): Randal Hale is an outspoken champion for open source GIS, a Tennessean, and a nice guy
@@ -67,5 +71,5 @@ Missing (null) values | 0
   - Tree Eyed (AI): required manual installation of dependencies (Python modules) within `plugins/tree_eyed/dependencies` as well as download of AI models
 
 ## Pain Points
-- for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it does not work well with SAGA on the host system
-- The QGIS Tree Density Calculator plugin is busted (as of late 2025)
+- for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system
+- The QGIS Tree Density Calculator plugin is busted as of late 2025
