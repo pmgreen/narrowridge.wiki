@@ -1,7 +1,7 @@
 # Estimating tree height and density
 Using USGS LiDAR data (from 2016-2017) to estimate tree locations and heights, both on parcels managed by Narrow Ridge Center and those privately managed by leaseholders.  
 
-## Preliminary results
+## Summary results
 <img width="45%" alt="image" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
 <img width="45%" alt="image" src="https://github.com/user-attachments/assets/08ff2565-0171-442f-b53b-7c95fa12b6b5" />
 
@@ -42,6 +42,9 @@ _Statistics on the same seed point data from the QGIS statistical summary tool<b
 - [x] use CHM to estimate individual tree heights
 - [x] use CHM to estimate tree volume
 - [x] produce reports (e.g. histograms, stats)
+
+### Detailed Steps
+...in process...
 
 ### Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
