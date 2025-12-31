@@ -5,9 +5,9 @@ Steps and references used to attempt an estimate of tree heights and density wit
 
 ## Preliminary results
 ### NRC managed parcels
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/36153f56-c68c-4679-82f8-54200d4562bb" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/36153f56-c68c-4679-82f8-54200d4562bb" />
 
-_Bar chart of seed points (estimates of tree locations and heights)_
+_Bar chart of seed points (estimates of tree locations and heights) within parcels managed by NRC_
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 Statistic | Value
@@ -29,7 +29,7 @@ Q3 | 57
 IQR | 26
 Missing (null) values | 0
 
-_Statistics from the same seed point data (from the QGIS statistical summary tool)_
+_Statistics on the same seed point data (from the QGIS statistical summary tool)_
 
 ### Leaseholder managed parcels
 ... in process ...
