@@ -67,7 +67,7 @@ _Statistics on the same seed point data (from the QGIS statistical summary tool)
   - Orfeo Toolbox Provider
   - Point sampling tool
   - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
-  - Tree Density Calculator (busted; see Pain Points)
+  - Tree Density Calculator (see Pain Points below)
   - Tree Eyed (AI): required manual installation of dependencies (Python modules) within `plugins/tree_eyed/dependencies` as well as download of AI models
 
 ## Pain Points
