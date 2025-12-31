@@ -1,47 +1,47 @@
 # Estimating tree height and density
-Steps and references used to attempt an estimate of tree heights and density within parcels held by the Narrow Ridge Center.
-
-**Technical note**: this work has been done using QGIS 3.44 (from ubuntugis unstable) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
+Using USGS LiDAR data (from 2016-2017) to estimate tree locations and heights, both on parcels managed by Narrow Ridge Center and those privately managed by leaseholders.  
 
 ## Preliminary results
-### NRC managed parcels
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/36153f56-c68c-4679-82f8-54200d4562bb" />
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/08ff2565-0171-442f-b53b-7c95fa12b6b5" />
 
-_Bar chart of seed points (estimates of tree locations and heights) within parcels managed by NRC_
+_Bar charts of 'seed points' (estimated tree locations and heights)_
+
+***
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-Statistic | Value
--- | --
-Count | 13098
-Sum | 584558
-Mean | 44.6296
-Median | 46
-St dev (pop) | 18.201
-St dev (sample) | 18.2017
-Minimum | 3
-Maximum | 115
-Range | 112
-Minority | 97
-Majority | 52
-Variety | 102
-Q1 | 31
-Q3 | 57
-IQR | 26
-Missing (null) values | 0
+Statistic | NRC managed | privately managed
+-- | -- | --
+Count | 13098 | 7532
+Sum | 584558 | 330295
+Mean | 44.6296 | 43.8522
+Median | 46 | 47
+St dev (pop) | 18.201 | 19.3578
+St dev (sample) | 18.2017 | 19.3591
+Minimum* | 3 | 3
+Maximum | 115 | 106
+Range | 112 | 103
+Minority | 97 | 94
+Majority | 52 | 53
+Variety | 102 | 97
+Q1 | 31 | 31
+Q3 | 57 | 57
+IQR | 26 | 26
+Missing (null) values | 0 | 0 
 
-_Statistics on the same seed point data (from the QGIS statistical summary tool)_
+_Statistics on the same seed point data from the QGIS statistical summary tool<br />
+\* 3' minimum is arbitrary_
 
-### Leaseholder managed parcels
-... in process ...
+***
 
 ## Basic Steps
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
 - [x] get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
 - [x] DSM - DTM = canopy height model (CHM)
 - [x] push CHM's to this repo
-- [ ] use CHM to estimate individual tree heights
-- [ ] use CHM to estimate tree volume
-- [ ] produce meaningful reports (e.g. histograms, stats)
+- [x] use CHM to estimate individual tree heights
+- [x] use CHM to estimate tree volume
+- [x] produce reports (e.g. histograms, stats)
 
 ### Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
@@ -49,8 +49,8 @@ _Statistics on the same seed point data (from the QGIS statistical summary tool)
 - [ ] remove areas of recent forest loss from the canopy height models
 - [ ] refine parcels
 - [ ] test AI plugins for tree detection
- - [x] Tree Eyed
- - [ ] MapFlow
+  - [x] Tree Eyed
+  - [ ] MapFlow
 - [ ] document steps taken here in more detail, to save others from unnecessary suffering
 
 ## References & Notes
@@ -73,3 +73,5 @@ _Statistics on the same seed point data (from the QGIS statistical summary tool)
 ## Pain Points
 - for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system
 - The QGIS Tree Density Calculator plugin is busted as of late 2025
+
+**Technical note**: this work has been done using QGIS 3.44 (from ubuntugis unstable) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
