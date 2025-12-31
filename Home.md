@@ -46,7 +46,7 @@ _Statistics on the same seed point data from the QGIS statistical summary tool<b
 ### Detailed Steps
 ...in process...
 
-### Enhancements
+## Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
 - [ ] remove areas of recent forest loss from the canopy height models
