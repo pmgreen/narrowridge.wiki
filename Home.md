@@ -1,5 +1,5 @@
 # Estimating tree height and density
-Using USGS LiDAR data (from 2016-2017) to estimate tree locations and heights, both on parcels managed by Narrow Ridge Center and those privately managed by leaseholders.  
+Summary results, steps, and references from an attempt to use USGS LiDAR data (from 2016-2017) to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.  
 
 ## Summary results
 <img width="45%" alt="image" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
