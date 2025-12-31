@@ -2,8 +2,8 @@
 Summary results, steps, and references from an attempt to use USGS LiDAR data (from 2016-2017) to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.  
 
 ## Summary results
-<img width="45%" alt="image" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
-<img width="45%" alt="image" src="https://github.com/user-attachments/assets/08ff2565-0171-442f-b53b-7c95fa12b6b5" />
+<img width="45%" alt="nrc managed barchart" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
+<img width="45%" alt="privately managed barchart" src="https://github.com/user-attachments/assets/c834366b-9a21-4554-80c8-445e4b8d33e8" />
 
 _Bar charts of 'seed points' (estimated tree locations and heights)_
 
