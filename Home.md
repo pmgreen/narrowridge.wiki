@@ -1,20 +1,12 @@
 # Estimating tree height and density
 Summary results, steps, and references from an attempt to use USGS LiDAR data (latest is from 2016-2017) to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.  
 
-## Summary results
-<img width="45%" alt="nrc managed barchart" src="https://github.com/user-attachments/assets/f98d8a84-d4bc-40f4-86b2-5df29fa44887" />
-<img width="45%" alt="privately managed barchart" src="https://github.com/user-attachments/assets/c834366b-9a21-4554-80c8-445e4b8d33e8" />
+NRC-managed parcels | privately-managed parcels
+-- | --
+<img width="100%" alt="barchart" src="https://github.com/user-attachments/assets/7ce14642-d2de-4d40-a7fe-bf05a3f429b4" /> | <img width="100%" alt="barchart" src="https://github.com/user-attachments/assets/c65d8663-5e71-4248-b893-4731f02ed255" />
+<img width="100%" alt="pie" src="https://github.com/user-attachments/assets/45d7efd6-fa38-4d49-8248-4ddea9adf238" /> | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/129b18e1-4a4a-4202-93c8-ebca324baa43" />
 
-_Bar charts of 'seed points' (estimated tree locations and heights)_
-
-***
-<img width="43%" alt="image" src="https://github.com/user-attachments/assets/312b3b9b-492c-439a-8e6c-ce3037f15c44" />
-<img width="45%" alt="image" src="https://github.com/user-attachments/assets/d80f3239-fb65-47dc-acee-84591184c137" />
-
-
-
-_Pie charts showing forested vs. non-forested areas (where 'forested' means vegetation over 10 ft. tall)_
-***
+## Statistical summary
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 Statistic | NRC managed | privately managed
