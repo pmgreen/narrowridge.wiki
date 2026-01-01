@@ -1,3 +1,5 @@
+# How these tree analyses were done
+
 ## Basic Steps
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
 - [x] get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
