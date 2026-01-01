@@ -1,4 +1,4 @@
-# Estimating tree height and density
+## Estimating tree height and density
 
 NRC-managed parcels | privately-managed parcels
 -- | --
