@@ -1,4 +1,4 @@
-## Estimating tree height and density
+# Estimating tree height and density
 
 NRC-managed parcels | privately-managed parcels
 -- | --
@@ -27,5 +27,5 @@ Q3 | 57 | 57
 IQR | 26 | 26
 Missing (null) values | 0 | 0 
 
-_Statistics on the same seed point data from the QGIS statistical summary tool<br />
+_Statistics on the same seed point data, from the QGIS statistical summary tool<br />
 \* 3' minimum is arbitrary_ [**TODO**: make this 10']
