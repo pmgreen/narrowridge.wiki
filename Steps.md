@@ -12,7 +12,9 @@
 ### Detailed Steps
 ...in process...
 
-## Enhancements
+**Technical note**: this work has been done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
+
+## Possible Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
 - [ ] for statistics and charts set forest threshold to 10'
@@ -44,4 +46,4 @@
 - for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system
 - The QGIS Tree Density Calculator plugin is busted as of late 2025
 
-**Technical note**: this work has been done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
+
