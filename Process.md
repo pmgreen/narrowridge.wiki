@@ -1,7 +1,3 @@
-# How these analyses were done
-
-**Technical note**: this work was done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
-
 ## Basic Steps
 - [x] get LiDAR data from the [USGS LiDAR Explorer](https://apps.nationalmap.gov/lidar-explorer/#/)
 - [x] get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
@@ -13,6 +9,12 @@
 
 ### Detailed Steps
 ...in process...
+
+**Technical note**: this work was done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seem to be the ways forward for working with LiDAR data as of late 2025.
+
+#### Pain Points
+- for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system
+- The QGIS Tree Density Calculator plugin is busted as of late 2025
 
 ## Possible Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
@@ -41,9 +43,5 @@
   - Processing Saga NextGen Provider (required compiling SAGA from source; see Pain Points below)
   - Tree Density Calculator (see Pain Points below)
   - Tree Eyed (AI): required manual installation of dependencies (Python modules) within `plugins/tree_eyed/dependencies` as well as download of AI models
-
-## Pain Points
-- for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system
-- The QGIS Tree Density Calculator plugin is busted as of late 2025
 
 
