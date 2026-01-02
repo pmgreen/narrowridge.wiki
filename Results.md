@@ -1,4 +1,5 @@
 ## Estimates of tree height and density
+_Based on USGS LiDAR data from 2016-2017_
 
 NRC-managed parcels | privately-managed parcels
 -- | --
