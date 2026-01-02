@@ -8,7 +8,7 @@ NRC-managed parcels | privately-managed parcels
 ## Statistical summary
 
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-Statistic | NRC managed | privately managed
+statistic | NRC managed | privately managed
 -- | -- | --
 Count | 12879 | 7055
 Sum | 583188 | 327242
