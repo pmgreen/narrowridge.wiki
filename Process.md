@@ -25,6 +25,7 @@
 - [ ] test AI plugins for tree detection
   - [x] Tree Eyed
   - [ ] MapFlow
+- [ ] do a comparative analysis using [USGS TreeMap data](https://data.fs.usda.gov/geodata/rastergateway/treemap/index.php)
 - [ ] document steps taken here in more detail, to save others from unnecessary suffering
 
 ## References & Notes
