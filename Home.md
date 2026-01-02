@@ -2,4 +2,4 @@ Summary results, steps, and references from an attempt to use USGS LiDAR data (l
 
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/ef6d334d-db9b-4856-ad85-c6f725719fcf" />
 
-_Canopy height model derived from LiDAR data._
+_Canopy height model (CHM) derived from LiDAR data._
