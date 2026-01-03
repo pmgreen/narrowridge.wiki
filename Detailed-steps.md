@@ -67,7 +67,7 @@
 1. `kart pull` 
 1. `kart add-dataset chm_nrc_managed`
 1. `kart add-dataset chm_privately_managed`
-1. `kart commit -m adding chm`
+1. `kart commit -m adding chm` (or whatever message)
 1. `kart push`
 
 ## References & Notes
