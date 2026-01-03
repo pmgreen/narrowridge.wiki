@@ -61,6 +61,9 @@
    - Create a new column using the formula `=IF(D150<10, "Non-forest", "Forest")` (taking 10 feet as the threshold)
    - Insert pie chart
    - Data Range is the new column ('Forest' vs. 'Non-forest'), check `Aggregate`
+7. Get statistical summaries
+   - in QGIS right click on seed point layer View > Statistical Summary > field is `chm`
+   - to add to spreadsheet, etc.: `Copy Statistics to Clipboard` (a little icon at the bottom of the stats window)
 
 ### push CHM's to this repo (using Kart command line; could also use plugin)
 1. `cd path/to/narrowridge`
