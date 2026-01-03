@@ -30,14 +30,15 @@
 1. save to tif
 
 ### use CHM to estimate individual tree heights
+#### Get a gaussian smoothed layer
 1. install Orfeo Toolbox (OTB) plugin
 1. Processing tool: OTB `Smoothing`
 1. `Smoothing type`: `gaussian`
 1. `Standard deviation`: `2`
 1. export to tif
 
-#### use CHM to estimate tree volume 
-(used standalone SAGA GIS app because SAGA plugin lacked the `Watershed segmentation` tool)
+#### use gaussian smoothed CHM to estimate tree volume 
+(used standalone SAGA GIS app because SAGA plugin lacked the `Watershed segmentation` tool, see References & Notes below)
 1. Browse to guassian-smoothed tif created above
 1. Right click and `Open`
 1. Under Data (top left), right click and `Add Layer to map`
