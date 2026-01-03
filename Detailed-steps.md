@@ -11,7 +11,7 @@
 1. Layer > Add Layer > Add Point Cloud layer... (or drag and drop)
 1. Point cloud data management > Clip (clip LiDAR data into two layers: one for NRC-managed parcel and another for privately managed)
 
-**Note:** Thee following steps were done twice, once for NRC managed and again for privately managed parcels
+**Note:** All of the following steps were done twice, once for NRC managed and again for privately managed parcels
 
 ### get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
 1. Get the Digital Terrain Model (DTM) 
