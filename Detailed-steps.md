@@ -62,7 +62,7 @@
    - Insert pie chart
    - Data Range is the new column ('Forest' vs. 'Non-forest'), check `Aggregate`
 
-### pushed CHM's to this repo (using Kart command line; could also use plugin)
+### push CHM's to this repo (using Kart command line; could also use plugin)
 1. `cd path/to/narrowridge`
 1. `kart pull` 
 1. `kart add-dataset chm_nrc_managed`
