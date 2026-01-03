@@ -38,7 +38,8 @@
 1. export to tif
 
 #### use gaussian smoothed CHM to estimate tree volume 
-(used standalone SAGA GIS app because SAGA plugin lacked the `Watershed segmentation` tool, see References & Notes below)
+installed and used standalone SAGA GIS app because SAGA plugin lacked the `Watershed segmentation` tool, see References & Notes below
+1. Open SAGA GIS standalone app
 1. Browse to guassian-smoothed tif created above
 1. Right click and `Open`
 1. Under Data (top left), right click and `Add Layer to map`
@@ -65,7 +66,8 @@
    - in QGIS right click on seed point layer View > Statistical Summary > field is `chm`
    - to add to spreadsheet, etc.: `Copy Statistics to Clipboard` (a little icon at the bottom of the stats window)
 
-### push CHM's to this repo (using Kart command line; could also use plugin)
+### push CHM's to this repo
+using Kart command line; could also use plugin
 1. `cd path/to/narrowridge`
 1. `kart pull` 
 1. `kart add-dataset chm_nrc_managed`
