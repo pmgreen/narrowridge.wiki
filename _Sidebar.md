@@ -1,1 +1,1 @@
-[Process](./Process.md)
+[Process](https://github.com/pmgreen/narrowridge/wiki/Process)
