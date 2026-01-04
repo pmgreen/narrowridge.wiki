@@ -70,9 +70,9 @@ installed and used standalone [SAGA GIS](https://saga-gis.sourceforge.io/) app b
    - to add to spreadsheet, etc.: `Copy Statistics to Clipboard` (a little icon at the bottom of the stats window)
 
 ***
-### push CHM layers to this repo
-using Kart command line; could also use plugin
-1. `cd path/to/narrowridge`
+### push CHM layers to this Kart repo
+using command line; could also use the Kart plugin
+1. `cd path/to/narrowridge repo`
 1. `kart pull` 
 1. `kart add-dataset chm_nrc_managed`
 1. `kart add-dataset chm_privately_managed`
