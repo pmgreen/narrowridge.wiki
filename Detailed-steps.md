@@ -1,6 +1,6 @@
 ## for review / replication
 
-**Technical note**: this work was done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS. Surprisingly, some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seemed to be the ways forward for working with LiDAR data as of late 2025.
+**Technical note**: this work was done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS.
 
 ### grab LiDAR data & add it to QGIS project
 1. https://apps.nationalmap.gov/lidar-explorer/#/
@@ -8,10 +8,11 @@
 1. under LiDAR, define an Area of Interest (AOI)
 1. Ctrl+drag mouse, results appear on the right
 1. download LiDAR within AOI
-1. Layer > Add Layer > Add Point Cloud layer... (or drag and drop)
-1. Point cloud data management > Clip (clip LiDAR data into two layers: one for NRC-managed parcel and another for privately managed)
+1. open QGIS
+1. Layer > Add Layer > Add Point Cloud layer... (or drag and drop) to add LiDAR data to QGIS project
+1. Point cloud data management > Clip (to clip LiDAR data to parcel boundaries)
 
-**Note:** All of the following steps were done twice, once for NRC managed and again for privately managed parcels
+**Note:** All of the following steps were done twice, once for NRC-managed and again for leaseholder-managed parcels
 
 ### get digital surface model (DSM) and digital terrain model (DTM) from LiDAR data
 1. Get the Digital Terrain Model (DTM) 
@@ -93,5 +94,6 @@ using Kart command line; could also use plugin
   - Tree Eyed (AI): required manual installation of dependencies (Python modules) within `plugins/tree_eyed/dependencies` as well as download of AI models
 
 #### Pain Points
-- for Ubuntu folks: flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system
+- for Ubuntu folks: some QGIS builds (like 3.40 LTS) can't handle LiDAR (.las or .laz files) because they lack PDAL support. Either Flatpak QGIS or QGIS from the ubuntugis unstable PPA (and probably older versions of QGIS as well) seemed to be the ways forward for working with LiDAR data as of late 2025
+- flatpak QGIS has PDAL (LiDAR) support but because it's sandboxed, it doesn't work well with SAGA on the host system (so it may not be possible to use the SAGA Next Gen plugin)
 - The QGIS Tree Density Calculator plugin is busted as of late 2025
