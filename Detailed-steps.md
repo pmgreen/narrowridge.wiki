@@ -2,7 +2,7 @@
 
 **Technical note**: this work was done using QGIS 3.44 (from the ubuntugis unstable PPA) on Ubuntu 24.04 LTS.
 
-### grab LiDAR data & add it to QGIS project
+### grab LiDAR data & add it to QGIS
 1. https://apps.nationalmap.gov/lidar-explorer/#/
 1. search address (upper right) 
 1. under LiDAR, define an Area of Interest (AOI)
@@ -33,15 +33,15 @@
 ***
 ### use CHM to estimate individual tree heights
 the following is an adaptation of [this AWF-Wiki page on Individual Tree Detection](https://wiki.awf.forst.uni-goettingen.de/wiki/index.php/Individual_Tree_Detection_(ITC)) (last edited 2018)
-#### Get a gaussian smoothed layer
+#### smooth out the CHM layer
 1. install Orfeo Toolbox (OTB) plugin
 1. Processing tool: OTB `Smoothing`
 1. `Smoothing type`: `gaussian`
 1. `Standard deviation`: `2`
 1. export to tif
 
-#### use Gaussian smoothed CHM to estimate tree crown locations (as seed points)
-installed and used standalone SAGA GIS app because SAGA plugin lacked the `Watershed segmentation` tool, see References & Notes below
+#### use smoothed CHM to estimate tree crown locations (as seed points)
+installed and used standalone [SAGA GIS](https://saga-gis.sourceforge.io/) app because the QGIS SAGA plugin lacked the `Watershed segmentation` tool (see References & Notes below)
 1. Open SAGA GIS standalone app
 1. Browse to guassian-smoothed tif created above
 1. Right click and `Open`
@@ -53,7 +53,7 @@ installed and used standalone SAGA GIS app because SAGA plugin lacked the `Water
 1. right click > `Save as...` > `*.shp`
 1. add this shapefile to QGIS project as a new layer
 
-### produce reports (e.g. histograms, stats)
+### produce reports (e.g. histograms, stats) using Google Sheets
 1. click on the seed point shapefile (from the step above)
 2. Export > `Save As...` > Excel
 3. Import Excel spreadsheet into Google Drive (for ease of chart making)
@@ -70,13 +70,13 @@ installed and used standalone SAGA GIS app because SAGA plugin lacked the `Water
    - to add to spreadsheet, etc.: `Copy Statistics to Clipboard` (a little icon at the bottom of the stats window)
 
 ***
-### push CHM's to this repo
+### push CHM layers to this repo
 using Kart command line; could also use plugin
 1. `cd path/to/narrowridge`
 1. `kart pull` 
 1. `kart add-dataset chm_nrc_managed`
 1. `kart add-dataset chm_privately_managed`
-1. `kart commit -m adding chm` (or whatever message)
+1. `kart commit -m adding chm`
 1. `kart push`
 
 ***
