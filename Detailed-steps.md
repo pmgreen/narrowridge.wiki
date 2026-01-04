@@ -38,7 +38,7 @@
 1. `Standard deviation`: `2`
 1. export to tif
 
-#### use gaussian smoothed CHM to estimate tree volume 
+#### use Gaussian smoothed CHM to estimate tree crown locations (as seed points)
 installed and used standalone SAGA GIS app because SAGA plugin lacked the `Watershed segmentation` tool, see References & Notes below
 1. Open SAGA GIS standalone app
 1. Browse to guassian-smoothed tif created above
