@@ -22,8 +22,8 @@ Range | 105 | 96
 Minority | 97 | 94
 Majority | 52 | 53
 Variety | 95 | 90
-Forested (>= 10') | 83.9% | 63.7%
-Non-Forested (< 10') | 16.1% | 36.3%
-Total acreage | 298.0 | 244.6
+Forested* | 83.9% | 63.7%
+Non-Forested* | 16.1% | 36.3%
+Acreage | 298.0 | 244.6
 
-\* **Note:** 10' minimum height is an arbitrary threshold for defining mature trees
+\* 10' arbitrary threshold for defining mature trees (data is from 2016-2017)
