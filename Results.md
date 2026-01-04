@@ -24,6 +24,5 @@ Majority | 52 | 53
 Variety | 95 | 90
 Forested (>= 10') | 83.9% | 63.7%
 Non-Forested (< 10') | 16.1% | 36.3%
-Missing (null) values | 0 | 0
 
 \* **Note:** 10' minimum height is an arbitrary threshold for defining mature trees
