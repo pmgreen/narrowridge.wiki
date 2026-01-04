@@ -27,4 +27,4 @@ Forested* | 250 ac. (83.9%) | 155.8 ac. (63.7%)
 Non-Forested* | 48 ac. (16.1%) | 88.8 ac (36.3%)
 
 
-\* with 10' as the arbitrary threshold for mature trees (in 2025, from 2016-2017 data)
+\* 10 feet is the arbitrary threshold for mature trees (in 2025, from 2016-2017 data)
