@@ -5,6 +5,6 @@ This wiki has summary results, processing steps, and references from an attempt 
 
 | 1 LiDAR data | 2 canopy height model | 3 trees estimates |
 | ------------ | --------------------- | ----------------- |
-| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/9a60b902-eab4-4866-bcd2-57d50d8436ba" /> | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/40aac55f-e2f9-48b9-ad47-f0d75ecca022" /> | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/35a28327-d72b-4a70-bc72-4f83bf267617" /> | 
+| <img width="100%" alt="lidar" src="https://github.com/user-attachments/assets/e3eee662-d73f-4345-bc28-665666e00aa1" /> | <img width="100%" alt="canopy height model" src="https://github.com/user-attachments/assets/da5252aa-9a74-4a27-a177-0e6df6c66ac2" /> | <img width="100%" alt="seed points" src="https://github.com/user-attachments/assets/96355210-9f8f-4f78-bedf-b0bb684c2a5b" /> | 
 
 
