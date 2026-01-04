@@ -6,9 +6,7 @@
 - [x] use CHM to estimate individual tree heights
 - [x] use CHM to estimate tree volume
 - [x] produce reports (e.g. histograms, stats)
-- [x] document steps taken here in more detail, to save others from unnecessary suffering
-
-For more detail: [detailed steps](https://github.com/pmgreen/narrowridge/wiki/Detailed-steps)
+- [x] document [these steps in more detail](https://github.com/pmgreen/narrowridge/wiki/Detailed-steps), so they can be reviewed and replicated
 
 ## Possible Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
