@@ -70,16 +70,6 @@ installed and used standalone [SAGA GIS](https://saga-gis.sourceforge.io/) app b
    - to add to spreadsheet, etc.: `Copy Statistics to Clipboard` (a little icon at the bottom of the stats window)
 
 ***
-### push CHM layers to this Kart repo
-using command line; could also use the Kart plugin
-1. `cd path/to/narrowridge repo`
-1. `kart pull` 
-1. `kart add-dataset chm_nrc_managed`
-1. `kart add-dataset chm_privately_managed`
-1. `kart commit -m adding chm`
-1. `kart push`
-
-***
 ## References & Notes
 - QGIS and LiDAR ([northrivergeographic.com](https://www.northrivergeographic.com/?s=lidar)): Randal Hale is an outspoken champion for open source GIS, a Tennessean, and a nice guy
 - Tree Height from LiDAR with QGIS ([YouTube](https://www.youtube.com/watch?v=yJpm6sBq8Sk)): helpful and concise video from Geospatial School on how to derive digital terrain model (DTM) and digital surface model (DSM) to then generate a canopy height model (CHM)
