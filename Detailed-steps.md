@@ -30,7 +30,9 @@
 1. Expression`"dsm@1" - "dtm@1"`
 1. save to tif
 
+***
 ### use CHM to estimate individual tree heights
+the following is an adaptation of [this AWF-Wiki page on Individual Tree Detection](https://wiki.awf.forst.uni-goettingen.de/wiki/index.php/Individual_Tree_Detection_(ITC)) (last edited 2018)
 #### Get a gaussian smoothed layer
 1. install Orfeo Toolbox (OTB) plugin
 1. Processing tool: OTB `Smoothing`
@@ -67,6 +69,7 @@ installed and used standalone SAGA GIS app because SAGA plugin lacked the `Water
    - in QGIS right click on seed point layer View > Statistical Summary > field is `chm`
    - to add to spreadsheet, etc.: `Copy Statistics to Clipboard` (a little icon at the bottom of the stats window)
 
+***
 ### push CHM's to this repo
 using Kart command line; could also use plugin
 1. `cd path/to/narrowridge`
@@ -76,6 +79,7 @@ using Kart command line; could also use plugin
 1. `kart commit -m adding chm` (or whatever message)
 1. `kart push`
 
+***
 ## References & Notes
 - QGIS and LiDAR ([northrivergeographic.com](https://www.northrivergeographic.com/?s=lidar)): Randal Hale is an outspoken champion for open source GIS, a Tennessean, and a nice guy
 - Tree Height from LiDAR with QGIS ([YouTube](https://www.youtube.com/watch?v=yJpm6sBq8Sk)): helpful and concise video from Geospatial School on how to derive digital terrain model (DTM) and digital surface model (DSM) to then generate a canopy height model (CHM)
