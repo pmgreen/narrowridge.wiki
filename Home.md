@@ -1,6 +1,6 @@
 ## Trees from LiDAR
 
-This wiki has summary results, processing steps, and references from an attempt to use USGS LiDAR data to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders. See the menu to the right. 
+This wiki has summary results, processing steps, and references from an attempt to use USGS LiDAR data to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.
 
 
 | clipped LiDAR data | canopy height model | trees |
