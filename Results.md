@@ -1,5 +1,5 @@
 ## Estimates of tree height and density
-_Based on USGS LiDAR data from 2016-2017_
+_Based on USGS LiDAR data from 2016-2017 ([Process](https://github.com/pmgreen/narrowridge/wiki/Process))_
 
 NRC-managed parcels | privately-managed parcels
 -- | --
@@ -15,7 +15,6 @@ Count | 12879 | 7055
 Sum | 583188 | 327242
 Mean | 45 | 46
 Median | 46 | 48
-St dev (pop) | 18 | 17
 St dev (sample) | 18 | 17
 Minimum* | 10 | 10
 Maximum | 115 | 106
@@ -23,9 +22,8 @@ Range | 105 | 96
 Minority | 97 | 94
 Majority | 52 | 53
 Variety | 95 | 90
-Q1 | 32 | 35
-Q3 | 58 | 58
-IQR | 26 | 23
+Forested (>= 10') | 83.9% | 63.7%
+Non-Forested (< 10') | 16.1% | 36.3%
 Missing (null) values | 0 | 0
 
 \* **Note:** 10' minimum height is an arbitrary threshold for defining mature trees
