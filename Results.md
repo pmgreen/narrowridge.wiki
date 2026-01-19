@@ -22,9 +22,9 @@ Range | 105 | 96
 Minority | 97 | 94
 Majority | 52 | 53
 Variety | 95 | 90
-Acreage | 298.0 | 244.6
-Forested* | 250 ac. (83.9%) | 155.8 ac. (63.7%)
-Non-Forested* | 48 ac. (16.1%) | 88.8 ac (36.3%)
+Acreage* | 298.0 | 244.6
+Forested** | 250 ac. (83.9%) | 155.8 ac. (63.7%)
+Non-Forested** | 48 ac. (16.1%) | 88.8 ac (36.3%)
 
-
-\* 10 feet is the arbitrary threshold for mature trees (in 2025, from 2016-2017 data)
+\* acreage is approximate
+\** 10 feet is the arbitrary threshold for mature trees (in 2025, from 2016-2017 data)
