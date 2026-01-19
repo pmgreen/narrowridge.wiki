@@ -11,6 +11,7 @@
 ## Possible Enhancements
 - [x] get Global Forest Change (GFC) data to account for post-2017 forest loss (TN LiDAR dates to 2016-2017)
   - [x] [create a script](https://gist.github.com/pmgreen/d526d32c2bf24abc07117016a01cc0e7) for getting GFC data using Google Earth Engine
+- [ ] refine parcels to clean up boundaries and align them with .gov parcel data
 - [ ] remove GFC areas of recent forest loss from the canopy height models
 - [ ] test AI plugins for tree detection
   - [x] Tree Eyed
