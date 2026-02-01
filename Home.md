@@ -1,4 +1,4 @@
-## Trees from LiDAR
+## Trees from LiDAR: Carbon Credit Feasibility
 
 This wiki has [summary results](https://github.com/pmgreen/narrowridge/wiki/Results), [processing steps](https://github.com/pmgreen/narrowridge/wiki/Process), and [detailed references](https://github.com/pmgreen/narrowridge/wiki/Detailed-steps) from an attempt to use USGS LiDAR data to estimate tree locations and heights, both on parcels managed by the Narrow Ridge Center and those privately managed by leaseholders.
 
